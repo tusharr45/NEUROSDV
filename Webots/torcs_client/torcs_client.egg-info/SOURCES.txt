@@ -1,0 +1,7 @@
+setup.py
+torcs_client/__init__.py
+torcs_client/driver.py
+torcs_client.egg-info/PKG-INFO
+torcs_client.egg-info/SOURCES.txt
+torcs_client.egg-info/dependency_links.txt
+torcs_client.egg-info/top_level.txt
